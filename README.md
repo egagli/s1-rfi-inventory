@@ -1,5 +1,7 @@
 # Sentinel-1 RFI annotation inventory
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=radar-interference)
+
 A global, daily inventory of the radio-frequency-interference (RFI) annotations that ESA's
 Sentinel-1 processor has written into every Level-1 product since 4 November 2021 (IPF 3.40).
 It covers every IW GRDH and EW GRDM product in the Copernicus Data Space Ecosystem (CDSE). The
